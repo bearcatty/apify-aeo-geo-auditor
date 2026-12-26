@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "AEO / GEO & Security Perimeter Audit Report",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Per-URL Audit Scores & Findings",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

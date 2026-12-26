@@ -1,0 +1,18 @@
+{
+  "name": "apify-aeo-geo-auditor",
+  "version": "1.0.0",
+  "description": "Zero-proxy, zero-Playwright Apify Pay-per-Event Actor for bulk AEO, GEO, llms.txt, and HTTP security perimeter auditing.",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node src/test-local.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}

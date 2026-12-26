@@ -1,0 +1,49 @@
+{
+  "title": "Bulk AEO / GEO / llms.txt & Security Perimeter Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Target Website URLs",
+      "type": "array",
+      "description": "List of 1 to 500 website URLs or domains to audit (e.g. https://example.com).",
+      "editor": "stringList",
+      "default": [
+        "https://cloudmarketdb.com",
+        "https://tourpricedb.com",
+        "https://supplyradar.bearcatty.workers.dev"
+      ],
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "maxItems": 500
+    },
+    "concurrency": {
+      "title": "Concurrency",
+      "type": "integer",
+      "description": "Maximum number of websites audited concurrently (1 to 20).",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "timeoutMs": {
+      "title": "Request Timeout (ms)",
+      "type": "integer",
+      "description": "Per-HTTP-request timeout in milliseconds (2000 to 30000).",
+      "default": 10000,
+      "minimum": 2000,
+      "maximum": 30000
+    },
+    "userAgent": {
+      "title": "User-Agent Header",
+      "type": "string",
+      "description": "Polite User-Agent string sent with audit HTTP requests.",
+      "default": "AEO-GEO-Auditor/1.0 (+https://github.com/bearcatty/apify-aeo-geo-auditor)",
+      "editor": "textfield"
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

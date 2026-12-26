@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "aeo-geo-ai-readiness-auditor",
+  "title": "Bulk AEO / GEO / llms.txt & Security Perimeter Auditor",
+  "description": "Zero-proxy, zero-Playwright bulk website auditor for SEO/GEO agencies. Scores 1 to 500 URLs (0 to 100) across AI crawler robots.txt rules, llms.txt & agents.md, JSON-LD/canonical/sitemap signals, and HTTP security perimeter.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "./Dockerfile",
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 256
+}

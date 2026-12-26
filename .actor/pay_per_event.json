@@ -1,0 +1,7 @@
+{
+  "url_audited": {
+    "eventTitle": "Audited Website URL",
+    "eventDescription": "Charged once per audited website URL (0-100 score + 4 subscores + prioritized fix list).",
+    "eventPriceUsd": 0.01
+  }
+}
